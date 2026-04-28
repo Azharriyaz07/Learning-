@@ -8,6 +8,7 @@ class Stack:
     def pop(self):
         if not self.is_empty():
             return self.items.pop()
+        #dsaldkashrla
            
     def top(self):
         if not self.is_empty():
